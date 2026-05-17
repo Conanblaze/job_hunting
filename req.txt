@@ -1,0 +1,34 @@
+# ── Web Framework ─────────────────────────────────────────────
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+
+# ── CSV / Data Layer ─────────────────────────────────────────
+numpy==1.26.4
+pandas==2.2.3
+openpyxl==3.1.5
+
+# ── Config ────────────────────────────────────────────────────
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-dotenv==1.0.1
+email-validator==2.2.0
+
+# ── AI ────────────────────────────────────────────────────────
+openai==1.51.0
+google-generativeai==0.7.2
+
+# ── Scraping ──────────────────────────────────────────────────
+playwright==1.47.0
+
+# ── Background Jobs ───────────────────────────────────────────
+celery[redis]==5.4.0
+redis==5.1.1
+
+# ── CLI Dashboard & Viewer ────────────────────────────────────
+rich==13.9.2
+
+# ── Dev / Testing ─────────────────────────────────────────────
+pytest==8.3.3
+pytest-asyncio==0.24.0
+httpx==0.27.2
